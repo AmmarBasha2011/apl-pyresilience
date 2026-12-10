@@ -3,7 +3,7 @@
  "package": "pyresilience",
  "version": "1.0.0",
  "title": "مكتبة pyresilience للغة APL",
- "description": "مكتبة pyresilience للغة APL. كلمات عربية للغة APL تلف حزمة pyresilience.",
+ "description": "أنماط مرونة للخدمات بأسماء عربية: إعادة المحاولة وقاطع الدائرة والمهلة.",
  "entry": "pyresilience_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
